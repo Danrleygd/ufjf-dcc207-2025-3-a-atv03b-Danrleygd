@@ -1,0 +1,38 @@
+{
+  "projeto": "Bolo de chocolate",
+  "colunas": [
+    {
+      "titulo": "A fazer",
+"wip": null,
+      "tarefas": [
+        {
+          "id": "card02","texto": "Assar","progresso": 0
+        },
+        {
+          "id": "card03","texto": "Servir","progresso": 0
+        }
+      ]
+    },
+    {
+      "titulo": "Fazendo",
+      "wip": 2,
+      "tarefas": [
+        {"id": "card04","texto": "Adiciona o chocolate","progresso": 20},
+        {"id": "card05","texto": "bater a massa","progresso": 30},
+        {"id": "card01","texto": "Unta a forma","progresso": 40}
+      ]
+    },
+    {
+      "titulo": "Feito",
+      "wip": null,
+      "tarefas": [
+        {
+          "id": "card00","texto": "Quebra os ovos","progresso": 100
+        },
+        {
+          "id": "card01","texto": "Adiciona farinha","progresso": 100
+        }
+      ]
+    }
+  ]
+}

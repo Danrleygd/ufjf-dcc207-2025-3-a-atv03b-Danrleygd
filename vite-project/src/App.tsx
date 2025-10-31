@@ -1,17 +1,21 @@
 
 import './App.css'
+import json from './data.json';
+import KanbanBord from './KanbanBords';
 
-type kanbanBord = {
+const data = json as KanbanBoardType;
+
+export type KanbanBoardType = {
   projeto : string,
-  colunas : Array<coluna>;
+  colunas : Array<ColunaType>;
 }
 
-type coluna = {
+export type ColunaType = {
   titulo : string,
   wip : number|null,
-  tarefas : Array<Card>;
+  tarefas : Array<CardType>;
 }
-type Card = {
+export type CardType = {
   id : string,
   texto : string,
   progresso : number;
@@ -20,7 +24,7 @@ type Card = {
 function App() {
 
   return (
-    <h1>Hello world</h1>
+    <KanbanBord quadro={data} />
   )
 }
 export default App
