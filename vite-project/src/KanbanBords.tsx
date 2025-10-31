@@ -1,4 +1,5 @@
 import type { KanbanBoardType } from "./App";
+import { Coluna } from "./Coluna";
 
 type KanbanBoardProps = {
   quadro: KanbanBoardType;
@@ -10,7 +11,7 @@ export default function KanbanBord({ quadro }: KanbanBoardProps) {
       <h1>{quadro.projeto}</h1>
       <ul className="colunas">
         {quadro.colunas.map((coluna) => {
-          return <li key={coluna.titulo}>{coluna.titulo}</li>;
+          return <Coluna key={coluna.titulo} coluna={coluna} />;
         })}
       </ul>
     </div>
