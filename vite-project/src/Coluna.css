@@ -1,0 +1,11 @@
+.coluna {
+    border: 1px solid lightgrey;
+    padding: 1em;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    list-style: none;
+    color: black;
+}
